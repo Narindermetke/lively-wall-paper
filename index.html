@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jon Snow — Kill The Boy | Live Interactive Wallpaper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-ice">
+  <div id="wallpaper-root">
+    <!-- Parallax Background Layer -->
+    <div id="bg-layer" aria-hidden="true">
+      <img id="jon-bg" src="assets/jon_snow.jpg" alt="" />
+      <div class="winter-mask"></div>
+      <div class="vignette-overlay"></div>
+      <img id="night-king-bg" src="assets/night_king.jpg" alt="" />
+      <img id="daenerys-bg" src="assets/daenerys_dragon.jpg" alt="" />
+      <div class="mist-band"></div>
+    </div>
+
+    <!-- Interactive Snow, Embers & Ripples Canvas -->
+    <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+    <!-- Optional Minimalist Clock -->
+    <div id="clock-widget" class="hud-fade hidden">
+      <div id="clock-time">00:00</div>
+      <div id="clock-date">MONDAY, DECEMBER 7</div>
+    </div>
+
+    <!-- Main Quote Overlay -->
+    <main id="quote-container" aria-label="Quote">
+      <h1 id="quote-text">
+        <span class="quote-line">KILL THE BOY</span>
+        <span class="quote-line quote-line-second">AND LET MAN BE BORN</span>
+      </h1>
+      <div class="quote-divider" aria-hidden="true">
+        <span class="quote-rule"></span>
+        <span class="quote-diamond"></span>
+        <span class="quote-rule quote-rule-right"></span>
+      </div>
+      <p id="quote-sub">Maester Aemon</p>
+    </main>
+
+    <!-- Discreet Interactive Controls (auto-hides on idle) -->
+    <aside id="controls-bar" class="hud-fade" aria-label="Wallpaper Controls">
+      <button id="btn-theme" class="ctrl-btn" title="Switch Auto / Ice / Fire Atmosphere (T)">
+        <span class="dot"></span>
+        <span id="theme-label">AUTO</span>
+      </button>
+      <button id="btn-clock" class="ctrl-btn" title="Toggle Clock (C)">CLOCK</button>
+      <button id="btn-hide" class="ctrl-btn" title="Hide Controls (H)">HIDE</button>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
